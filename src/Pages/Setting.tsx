@@ -64,7 +64,6 @@ export function Settings() {
         localStorage.removeItem("purge_token")
         localStorage.removeItem("purge_email")
         navigate("/login")
-        console.log( hasFullDeleteAccess, hasFullDeleteScope)
     }
 
     return (
