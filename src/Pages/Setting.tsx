@@ -6,15 +6,13 @@ import { api } from "@/api/axios.ts"
 import { toast } from "sonner"
 
 const SCOPE_LABELS: Record<string, string> = {
-    "https://www.googleapis.com/auth/gmail.readonly": "Read your emails",
     "https://www.googleapis.com/auth/gmail.modify": "Move emails to trash",
     "https://www.googleapis.com/auth/userinfo.email": "View your email address",
     "openid": "Verify your identity",
-    "https://mail.google.com/": "Permanently delete emails",
 }
 
 export function Settings() {
-    const { account, isLoading, hasFullDeleteAccess, hasFullDeleteScope, aiCleanupEnabled,refetch } = useAccount()
+    const { account, isLoading, aiCleanupEnabled,refetch } = useAccount()
     {/*const [isUpgrading, setIsUpgrading] = useState(false)*/}
     {/*  const [isToggling, setIsToggling] = useState(false)*/}
     const navigate = useNavigate()
